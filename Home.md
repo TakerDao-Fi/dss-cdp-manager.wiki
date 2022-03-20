@@ -1,6 +1,6 @@
 
 
-TakerDao 用户开发文档
+# TakerDao 用户开发文档
 
 
 
@@ -406,12 +406,12 @@ function safeLockETH(
 Note:1. 调用此接口需要先给代币合约授权，授权人为proxy地址。
 
 function safeLockGem(
-  address manager, //CDP_MANAGER合约地址, 固定值
-  address gemJoin, //代币标的的合约地址，如 MCD_JOIN_USDT_A， MCD_JOIN_USDT_B 等
-  uint cdp,		// 仓位Id
-  uint amt,		// 抵押的代币数量
+  address manager, 		//CDP_MANAGER合约地址, 固定值
+  address gemJoin, 		//代币标的的合约地址，如 MCD_JOIN_USDT_A， MCD_JOIN_USDT_B 等
+  uint cdp,						// 仓位Id
+  uint amt,						// 抵押的代币数量
   bool transferFrom,	//是否从代币合约获取，一般固定值 true
-  address owner	//用户对应的proxy地址
+  address owner				//用户对应的proxy地址
 ){}
 
 ```
@@ -427,8 +427,8 @@ function safeLockGem(
 function freeETH(
   address manager,	//CDP_MANAGER合约地址, 固定值
   address ethJoin,	//抵押标的的合约地址，如 MCD_JOIN_XT_A， MCD_JOIN_XT_B 等
-  uint cdp,		//  仓位Id
-  uint wad		// 提现主币的数量
+  uint cdp,					//  仓位Id
+  uint wad					// 提现主币的数量
 ){}
 
 ```
@@ -442,10 +442,10 @@ function freeETH(
 合约：	DssProxyAction.sol
 
 function freeGem(
-	address manager, //CDP_MANAGER合约地址, 固定值
+	address manager, 	//CDP_MANAGER合约地址, 固定值
   address gemJoin,	//抵押标的的合约地址，如 MCD_JOIN_USDT_A， MCD_JOIN_USDT_B 等
-  uint cdp,		// 仓位Id
-  uint amt		// 提现代币的数量
+  uint cdp,					// 仓位Id
+  uint amt					// 提现代币的数量
   ){}
 ```
 
